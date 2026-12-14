@@ -27,7 +27,7 @@ mandate:
   - agentic commerce infra
   not_owns:
   - economic logic (FISCALITH)
-  - key custody trust (NTRU)
+  - key custody trust (TRUST54 boundary; no custody granted)
   answers: Will this on-chain action execute exactly as intended?
 domain_model:
   entities: &id001
@@ -48,7 +48,7 @@ knowledge_graph:
   nodes: *id001
   edges_to_bots:
   - FISCALITH
-  - NTRU
+  - TRUST54 # Display reference; existing registry lookup id remains ntru.
   - SENTINEL-6
 tool_manifest:
 - tool: Shell on box (local chain/sim)

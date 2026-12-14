@@ -42,7 +42,7 @@ Scale: VERIFIED / SUPPORTED / ASSUMED / UNKNOWN · Rule:
 ## 13. Regression Suite
 ## 14. Telemetry
 ## 15. Receipts
-Format: · Sink: LEDGER · Signed by: (NTRU, when live)
+Format: · Sink: LEDGER · Signed by: independently configured signer, when approved (TRUST54 names the institution, not an active signer)
 ## 16. Learning History
 | Date | Lesson | Source |
 |---|---|---|

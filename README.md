@@ -5,7 +5,7 @@ Status: DRAFT v0.1, published 2026-10-15 with NEURO approval. No agents created 
 
 ## Layers
 1. **Intelligence Grid**: city OS (ASTRA, OMARCHY SCOUT, HERMES, AEGIS, VERITY, MEMORIA, DISPATCH, LEDGER, FORGE, ATLAS).
-2. **District bots**: senior domain institutions (principal architect, CHAOS CODE, NTRU, SENTINEL-6, EXPLOIT WATCH, NEXUS PUBLICA, FISCALITH, ARC, MODEL LAB, EVALS, CREATOR, 789 STUDIOS, CHAOS RANK, BOTBAE, CONSTRUCTION, TERRA54, HOLOFOIL ARCANA54).
+2. **District bots**: senior domain institutions (principal architect, CHAOS CODE, TRUST54, SENTINEL-6, EXPLOIT WATCH, NEXUS PUBLICA, FISCALITH, ARC, MODEL LAB, EVALS, CREATOR, 789 STUDIOS, CHAOS RANK, BOTBAE, CONSTRUCTION, TERRA54, HOLOFOIL ARCANA54).
 3. **Specialists**: these are temporary contexts (GrokBot subagents/modes) spawned by a senior bot. They are never permanent agents.
 
 ## Inheritance model
